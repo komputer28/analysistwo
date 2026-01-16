@@ -1,0 +1,349 @@
+   <!DOCTYPE html>
+   <html lang="id">
+   <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>ANALISIS PENGUJIAN LABORATORIUM 2</title>
+
+     <script src="https://cdn.tailwindcss.com"></script>
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+     <style>
+       body { font-family: 'Poppins', sans-serif; }
+       .foto-galeri{
+         width:100%;
+         height:190px;
+         object-fit:cover;
+         border-radius:18px;
+         box-shadow:0 15px 30px rgba(0,0,0,.2);
+         transition:.4s;
+       }
+       .foto-galeri:hover{
+         transform:scale(1.08);
+         box-shadow:0 30px 50px rgba(0,0,0,.4);
+       }
+       .video-card{
+         border-radius:22px;
+         overflow:hidden;
+         box-shadow:0 20px 40px rgba(0,0,0,.35);
+       }
+     </style>
+   </head>
+
+   <body class="bg-slate-100">
+
+   <!-- ================= HEADER ================= -->
+   <header class="bg-gradient-to-r from-[#021b2f] via-[#032e2e] to-[#021b2f] sticky top-0 z-50 shadow-xl">
+     <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4 text-white">
+       <div class="flex gap-4">
+         <img src="logoSMKNKABUH-removebg-preview.png" class="h-14">
+         <img src="01 APL.png" class="h-14">
+         <img src="logo_klsapl-removebg-preview.png" class="h-14">
+       </div>
+       <nav class="flex gap-6 text-sm font-semibold">
+     <a href="#">Beranda</a>
+     <a href="#galeri">Galeri</a>
+     <a href="#video">Video</a>
+     <a href="#tentang">Tentang</a>
+     <a href="#kontak">Kontak</a>
+   </nav>
+
+     </div>
+   </header>
+
+   <!-- ================= HERO ================= -->
+   <section class="min-h-screen flex items-center justify-center text-white bg-gradient-to-br from-[#020617] via-[#032e2e] to-[#021b2f]">
+     <div class="text-center max-w-4xl px-6">
+       <h1 class="text-5xl md:text-6xl font-extrabold mb-6">
+         ANALISIS PENGUJIAN LABORATORIUM 2
+       </h1>
+       <p class="text-cyan-100 mb-8">
+         Website resmi kelas APL 2 – SMK Negeri Kabuh Jombang
+       </p>
+       <a href="#galeri" class="bg-cyan-500 px-8 py-4 rounded-full font-semibold hover:bg-cyan-600">
+         Lihat Galeri
+       </a>
+     </div>
+   </section>
+
+   <!-- ================= FOTO UTAMA (SENDIRI) ================= -->
+   <section class="py-24 bg-gradient-to-br from-[#020617] via-[#032e2e] to-[#021b2f] text-white">
+     <div class="max-w-6xl mx-auto px-6 text-center">
+       <h2 class="text-4xl font-extrabold mb-6">Selamat Datang di Kelas Kami</h2>
+       <p class="text-slate-300 max-w-3xl mx-auto mb-12">
+         Dokumentasi kebersamaan kelas Analisis Pengujian Laboratorium 2
+       </p>
+
+     <!-- Grid 3 Foto + 1 tengah -->
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+
+       <!-- Foto 1 -->
+       <div class="rounded-3xl overflow-hidden shadow-2xl">
+         <img src="fotokelas10.jpg" class="w-full h-64 object-cover foto-galeri">
+         <p class="mt-2 text-white font-semibold">With Bu Randika</p>
+       </div>
+
+       <!-- Foto 2 -->
+       <div class="rounded-3xl overflow-hidden shadow-2xl">
+         <img src="fotokelas11.jpg" class="w-full h-64 object-cover foto-galeri">
+         <p class="mt-2 text-white font-semibold">With Bu Dewi</p>
+       </div>
+
+       <!-- Foto 3 -->
+       <div class="rounded-3xl overflow-hidden shadow-2xl">
+         <img src="bu ami.jpeg" class="w-full h-64 object-cover foto-galeri">
+         <p class="mt-2 text-white font-semibold">With Bu Ami</p>
+       </div>
+
+       <!-- Foto 4 tengah -->
+       <div class="md:col-start-2 rounded-3xl overflow-hidden shadow-2xl">
+         <img src="bar7.jpg" class="w-full h-64 object-cover foto-galeri">
+         <p class="mt-2 text-white font-semibold">With Bapak & Ibu Guru APL</p>
+       </div>
+
+     </div>
+
+
+   <!-- ================= GALERI FOTO ================= -->
+   <section id="galeri" class="py-28 bg-gradient-to-br from-[#020617] via-[#032e2e] to-[#021b2f] text-white">
+     <div class="max-w-7xl mx-auto px-6">
+       <h2 class="text-5xl font-extrabold text-center mb-16 text-white">
+         Class Photo Gallery
+       </h2>
+
+       <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+
+         <img src="praktek.jpg" class="foto-galeri">
+         <img src="praktek2.jpg" class="foto-galeri">
+         <img src="praktek11.jpg" class="foto-galeri">
+         <img src="fotokelas10.jpg" class="foto-galeri">
+         <img src="fotokelas11.jpg" class="foto-galeri">
+         <img src="bersama.jpg" class="foto-galeri">
+         <img src="bersama.jpg" class="foto-galeri">
+         <img src="barrrr.jpg" class="foto-galeri">
+         <img src="luar.jpg" class="foto-galeri">
+         <img src="bar22.jpg" class="foto-galeri">
+         <img src="bar3.jpg" class="foto-galeri">
+         <img src="bar7.jpg" class="foto-galeri">
+         <img src="bar66.jpg" class="foto-galeri">
+         <img src="jalan1.jpeg" class="foto-galeri">
+         <img src="jalan2.jpeg" class="foto-galeri">
+         <img src="jalan3.jpeg" class="foto-galeri">
+         <img src="jalan4.jpeg" class="foto-galeri">
+         <img src="jalan5.jpeg" class="foto-galeri">
+         <img src="jalan6.jpeg" class="foto-galeri">
+         <img src="jalan7.jpeg" class="foto-galeri">
+         <img src="jalan8.jpeg" class="foto-galeri">
+         <img src="jalan9.jpeg" class="foto-galeri">
+         <img src="jalan10.jpeg" class="foto-galeri">
+         <img src="jalan11.jpeg" class="foto-galeri">
+         <img src="jalan12.jpeg" class="foto-galeri">
+         <img src="jalan13.jpeg" class="foto-galeri">
+         <img src="jalan14.jpeg" class="foto-galeri">
+         <img src="jalan15.jpeg" class="foto-galeri">
+         <img src="jalan16.jpeg" class="foto-galeri">
+         <img src="jalan17.jpeg" class="foto-galeri">
+         <img src="jalan18.jpeg" class="foto-galeri">
+         <img src="jalan19.jpeg" class="foto-galeri">
+         <img src="jalan20.jpeg" class="foto-galeri">
+         <img src="jalan21.jpeg" class="foto-galeri">
+         <img src="jalan22.jpeg" class="foto-galeri">
+         <img src="jalan23.jpeg" class="foto-galeri">
+         <img src="WhatsApp Image 2024-12-02 at 15.13.29_51f9998b.jpg" class="foto-galeri">
+         <img src="WhatsApp Image 2025-01-17 at 15.16.16_e1f0ec19.jpg" class="foto-galeri">
+        <img src="HUKUM.jpeg" class="foto-galeri">
+        <img src="FTBR.jpeg" class="foto-galeri">
+
+       </div>
+     </div>
+   </section>
+
+
+   <!-- ================= GALERI VIDEO ================= -->
+   <section id="video" class="py-28 bg-gradient-to-br from-[#020617] via-[#032e2e] to-[#021b2f] text-white">
+     <div class="max-w-7xl mx-auto px-6">
+
+       <h2 class="text-5xl font-extrabold text-center mb-16">
+         Class Video Gallery
+       </h2>
+
+       <!-- VIDEO UTAMA (TENGAH BESAR) -->
+       <div class="mb-20 flex justify-center">
+         <div class="w-full lg:w-3/4 bg-black rounded-3xl overflow-hidden shadow-[0_40px_80px_rgba(0,0,0,0.7)]">
+           <video controls class="w-full h-[520px] object-cover">
+             <source src="WhatsApp Video 2026-01-16 at 09.16.04.mp4" type="video/mp4">
+           </video>
+           <div class="p-6 text-center">
+             <h3 class="text-2xl font-bold tracking-wide text-cyan-300">
+               Masa Masa Bersama
+             </h3>
+             <p class="text-slate-300 mt-2">
+               Momen kebersamaan kelas Analisis Pengujian Laboratorium 2
+             </p>
+           </div>
+         </div>
+       </div>
+
+       <!-- VIDEO LAINNYA -->
+       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+         <div class="bg-black rounded-2xl overflow-hidden shadow-2xl">
+           <video controls class="w-full h-64 object-cover">
+             <source src="WhatsApp Video 2026-01-16 at 10.32.20.mp4" type="video/mp4">
+           </video>
+           <p class="p-4 text-center font-semibold">JEJE</p>
+         </div>
+
+         <div class="bg-black rounded-2xl overflow-hidden shadow-2xl">
+           <video controls class="w-full h-64 object-cover">
+             <source src="SnapVideo.app_AQMGiqYVR_z80m-vEjxGKSJJBYlfG-9HXa1WCnNX8HxGRfs83Uw213giMYa_1toU0rPYChdzaRjiHlqogJY9UpNBP64r1dtpchnChI8.mp4" type="video/mp4">
+           </video>
+           <p class="p-4 text-center font-semibold">Masak Masak</p>
+         </div>
+         
+         <div class="bg-black rounded-2xl overflow-hidden shadow-2xl">
+            <video controls class="w-full h-64 object-cover">
+              <source src="presentasi.mp4" type="video/mp4">
+            </video>
+            <p class="p-4 text-center font-semibold">Presentasi PKL</p>
+          </div>
+
+         <div class="bg-black rounded-2xl overflow-hidden shadow-2xl">
+            <video controls class="w-full h-64 object-cover">
+              <source src="sawah.mp4" type="video/mp4">
+            </video>
+            <p class="p-4 text-center font-semibold">Spot APL</p>
+          </div>
+
+       </div>
+
+     </div>
+   </section>
+    <!-- ================= JURUSAN (LEVEL TERAKHIR) ================= -->
+      <section class="relative py-36 text-white overflow-hidden
+        bg-gradient-to-br from-[#020617] via-[#032e2e] to-[#021b2f]">
+
+        <!-- background SVG lab -->
+        <svg class="absolute inset-0 w-full h-full opacity-[0.08]" viewBox="0 0 800 600" fill="none">
+          <circle cx="400" cy="300" r="200" stroke="#22d3ee" stroke-width="2"/>
+          <circle cx="200" cy="150" r="80" stroke="#34d399" stroke-width="2"/>
+          <circle cx="600" cy="450" r="100" stroke="#38bdf8" stroke-width="2"/>
+          <line x1="200" y1="150" x2="400" y2="300" stroke="#22d3ee" />
+          <line x1="600" y1="450" x2="400" y2="300" stroke="#38bdf8" />
+        </svg>
+
+        <!-- glow effect -->
+        <div class="absolute -top-40 -left-40 w-[520px] h-[520px] bg-cyan-500/25 rounded-full blur-[160px]"></div>
+        <div class="absolute bottom-0 right-0 w-[520px] h-[520px] bg-emerald-400/20 rounded-full blur-[160px]"></div>
+
+        <div class="relative container mx-auto text-center px-6">
+
+          <h2 class="text-5xl md:text-6xl font-extrabold mb-8 tracking-wide animate-fadeUp">
+            🧪 Jurusan Analisis Pengujian Laboratorium
+          </h2>
+
+          <p class="max-w-4xl mx-auto text-lg md:text-xl text-cyan-100 mb-24 leading-relaxed animate-fadeUp delay-200">
+            Program keahlian berbasis <span class="text-cyan-300 font-semibold">sains & industri</span>
+            yang membekali peserta didik dengan kompetensi
+            <span class="text-emerald-300 font-semibold">analisis kimia</span>,
+            pengujian mutu bahan, serta penerapan
+            <span class="text-sky-300 font-semibold">K3 & standar industri modern</span>.
+          </p>
+
+          <div class="grid md:grid-cols-3 gap-16">
+
+            <!-- CARD -->
+            <div class="group glass-card animate-fadeUp delay-300">
+              <div class="icon-box bg-cyan-400/20 text-cyan-300">🧪</div>
+              <h3 class="card-title text-cyan-300">Analisis Kimia</h3>
+              <p class="card-text">
+                Praktik titrasi, gravimetri, spektrofotometri,
+                analisis kualitatif & kuantitatif sesuai standar laboratorium.
+              </p>
+            </div>
+
+            <div class="group glass-card animate-fadeUp delay-500">
+              <div class="icon-box bg-emerald-400/20 text-emerald-300">🔬</div>
+              <h3 class="card-title text-emerald-300">Instrumen Laboratorium</h3>
+              <p class="card-text">
+                Pengoperasian alat ukur, kalibrasi,
+                preparasi sampel, dan pengujian bahan.
+              </p>
+            </div>
+
+            <div class="group glass-card animate-fadeUp delay-700">
+              <div class="icon-box bg-sky-400/20 text-sky-300">🏭</div>
+              <h3 class="card-title text-sky-300">Kesiapan Industri</h3>
+              <p class="card-text">
+                Penerapan K3, SOP, dokumentasi laporan uji,
+                serta kesiapan kerja industri nasional.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FOOTER ================= -->
+      <footer class="relative bg-[#020617] text-slate-300 py-10 text-center border-t border-cyan-500/30">
+        <p class="text-sm tracking-wide leading-relaxed">
+          © 2026<br>
+          <span class="text-cyan-400 font-semibold text-lg">
+            ANALISIS PENGUJIAN LABORATORIUM 2
+          </span><br>
+          SMK NEGERI KABUH JOMBANG
+        </p>
+      </footer>
+
+      <!-- ================= ANIMATION & CARD STYLE ================= -->
+      <style>
+        .glass-card {
+          background: rgba(255,255,255,0.12);
+          backdrop-filter: blur(18px);
+          padding: 3rem;
+          border-radius: 28px;
+          box-shadow: 0 30px 60px rgba(0,0,0,.4);
+          transition: transform .5s, box-shadow .5s;
+        }
+
+        .glass-card:hover {
+          transform: translateY(-14px) scale(1.03);
+          box-shadow: 0 40px 80px rgba(0,0,0,.6);
+        }
+
+        .icon-box {
+          width: 80px;
+          height: 80px;
+          margin: 0 auto 1.5rem;
+          border-radius: 20px;
+          font-size: 38px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .card-title {
+          font-size: 1.6rem;
+          font-weight: 700;
+          margin-bottom: 1rem;
+        }
+
+        .card-text {
+          color: #e5e7eb;
+          line-height: 1.7;
+        }
+
+        @keyframes fadeUp {
+          from { opacity: 0; transform: translateY(40px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fadeUp {
+          animation: fadeUp 1s ease forwards;
+        }
+
+        .delay-200 { animation-delay: .2s }
+        .delay-300 { animation-delay: .3s }
+        .delay-500 { animation-delay: .5s }
+        .delay-700 { animation-delay: .7s }
+      </style>
